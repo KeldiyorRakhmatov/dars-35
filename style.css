@@ -10,4 +10,18 @@ h1 {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+
+    border: 2px solid green;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: antiquewhite;
+
+    transition: 0.3s ease-in;
+}
+
+h1:hover {
+    cursor: pointer;
+    color: antiquewhite;
+    background-color: green;
+    transform: translate(-50%, -50%) scale(1.2);
 }
